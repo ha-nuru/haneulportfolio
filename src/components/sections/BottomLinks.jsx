@@ -12,13 +12,9 @@ export default function BottomLinks() {
                     <p className="copyRight-text">2025 © Goh Haneul's portfolio</p>
                     <div className="info-inner">
                         <a
-                            href="javascript:void(0)"
-                            disabled
-                            style={{
-                                color: '#b0b0b0',
-                                pointerEvents: 'none',
-                                cursor: 'not-allowed',
-                            }}
+                            href="https://foam-tractor-439.notion.site/2ef7f9b0909c80eba254c3b8e32e6b5b?pvs=74"
+                            target="_blank"
+                            rel="noreferrer"
                         >
                             Resume
                         </a>
