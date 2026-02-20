@@ -1,7 +1,7 @@
 const { readFileSync, writeFileSync, readdirSync, statSync } = require('fs');
 const { join } = require('path');
 
-const BASE_PATH = '/gohhaneul';
+const BASE_PATH = '/haneulportfolio';
 const distPath = join(process.cwd(), 'dist');
 
 // HTML 파일 경로 수정
